@@ -1,6 +1,4 @@
-# Redeemy
-
-Use your points to finance any social project.
+# Datafill
 
 ## Contributing Requirements
 
